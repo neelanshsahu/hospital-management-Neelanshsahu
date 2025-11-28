@@ -1,0 +1,15 @@
+2025-11-28 21:59:23,993 INFO: Loaded data from records.json
+2025-11-28 22:00:42,084 INFO: Saved data to records.json
+2025-11-28 22:00:42,085 INFO: Added doctor D001
+2025-11-28 22:05:21,473 INFO: Saved data to records.json
+2025-11-28 22:05:21,473 INFO: Added doctor D002
+2025-11-28 22:08:24,915 INFO: Saved data to records.json
+2025-11-28 22:08:24,915 INFO: Added doctor D003
+2025-11-28 22:09:04,300 INFO: Saved data to records.json
+2025-11-28 22:09:04,300 INFO: Added patient P001
+2025-11-28 22:09:43,449 INFO: Saved data to records.json
+2025-11-28 22:09:43,449 INFO: Assigned doctor D001 to patient P001
+2025-11-28 22:10:50,615 INFO: Saved data to records.json
+2025-11-28 22:10:50,615 INFO: Added patient P002
+2025-11-28 22:13:26,536 INFO: Saved data to records.json
+2025-11-28 22:13:26,537 INFO: Assigned doctor D003 to patient P002
